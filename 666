@@ -1,0 +1,49 @@
+for i,v in next,workspace:children''do
+		if(v:IsA'BasePart')then
+			me=v;
+			Overseen1=Instance.new('BillboardGui',me);
+			Overseen1.Name='noway';
+			Overseen1.Adornee=me;
+			Overseen1.Size=UDim2.new(2.5,0,2.5,0)
+			Overseen=Instance.new'TextLabel';
+			Overseen.Text='';
+			Overseen.Font='SourceSansBold';
+			Overseen.FontSize='Size48';
+			Overseen.TextColor3=Color3.new(1, 0, 0);
+			Overseen.Size=UDim2.new(1.25,0,1.25,0);
+			Overseen.Position=UDim2.new(-0.125,-22,-1.1,0);
+			Overseen.BackgroundTransparency=1;
+			Overseen.Parent=bbg;
+		end; end;
+
+
+
+
+	function xds(dd)
+		for i,ggbg in next,dd:children''do
+			if(ggbg:IsA'BasePart')then
+				ggbg.BrickColor=BrickColor.new'Really black';
+				ggbg.TopSurface='Smooth';
+				ggbg.BottomSurface='Smooth';
+				azemec=Instance.new('SelectionBox',ggbg);
+				azemec.Adornee=ggbg;
+				azemec.Color=BrickColor.new'Bright red';
+				azemec=Instance.new('PointLight',ggbg);
+				azemec.Color=Color3.new(1, 0, 0);
+				azemec.Range=15;
+				azemec.Brightness=5;
+				azemec2=Instance.new('Fire',ggbg);
+				azemec2.Size=5;
+				azemec2.Heat=22;
+				azemec2.Color = Color3.new(1, 0, 0)
+				azemec2.SecondaryColor = Color3.new(1, 0, 0)
+			end;
+
+			local dec = 'http://www.roblox.com/asset/?id=';
+			local fac = {'Front', 'Back', 'Left', 'Right', 'Top', 'Bottom'}
+			if #(ggbg:GetChildren())>0 then
+				xds(ggbg) 
+			end
+		end
+	end
+	xds(game.Workspace)
